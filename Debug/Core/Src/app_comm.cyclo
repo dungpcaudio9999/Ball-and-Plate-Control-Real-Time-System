@@ -1,0 +1,3 @@
+../Core/Src/app_comm.c:18:6:App_Comm_Init	1
+../Core/Src/app_comm.c:24:6:HAL_UARTEx_RxEventCallback	3
+../Core/Src/app_comm.c:40:6:HAL_UART_ErrorCallback	2

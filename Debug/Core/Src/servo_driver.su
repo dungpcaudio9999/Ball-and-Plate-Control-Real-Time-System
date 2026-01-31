@@ -1,0 +1,2 @@
+../Core/Src/servo_driver.c:4:6:Servo_Init_Start	8	static
+../Core/Src/servo_driver.c:10:6:Servo_Set_Angle	24	static

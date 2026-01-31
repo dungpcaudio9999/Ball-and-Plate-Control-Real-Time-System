@@ -1,0 +1,5 @@
+../Core/Src/freertos.c:77:6:vApplicationGetIdleTaskMemory	1
+../Core/Src/freertos.c:91:6:MX_FREERTOS_Init	1
+../Core/Src/freertos.c:138:6:StartControlTask	1
+../Core/Src/freertos.c:167:6:StartTelemetryTask	1
+../Core/Src/freertos.c:211:6:StartHealthTask	1
